@@ -7,7 +7,7 @@
 Centralized archive of square emblem and project artwork assets for `projectGloria` repositories.
 
 <!-- AUTO:BADGES_START -->
-<img src="https://img.shields.io/badge/assets-31_emblems-A855F7?style=flat-square" alt="Assets" />
+<img src="https://img.shields.io/badge/assets-33_emblems-A855F7?style=flat-square" alt="Assets" />
 <img src="https://img.shields.io/badge/formats-PNG_%7C_JPEG-2b2d34?style=flat-square" alt="Formats" />
 <img src="https://img.shields.io/badge/aspect_ratio-1%3A1-2b2d34?style=flat-square" alt="Aspect Ratio" />
 <img src="https://img.shields.io/github/last-commit/projectGloria/Signa?style=flat-square&color=A855F7" alt="Last commit" />
@@ -50,50 +50,56 @@ Generation runs locally with Stable Diffusion 1.5 and stable-diffusion.cpp. The 
 <table align="center">
   <tr>
     <td align="center" width="180"><img src="Ada.png" width="140" alt="Ada" /><br /><code>Ada.png</code></td>
+    <td align="center" width="180"><img src="Aspectus.png" width="140" alt="Aspectus" /><br /><code>Aspectus.png</code></td>
     <td align="center" width="180"><img src="Auriga.png" width="140" alt="Auriga" /><br /><code>Auriga.png</code></td>
     <td align="center" width="180"><img src="Babbage.png" width="140" alt="Babbage" /><br /><code>Babbage.png</code></td>
-    <td align="center" width="180"><img src="BraveTweaker.png" width="140" alt="BraveTweaker" /><br /><code>BraveTweaker.png</code></td>
   </tr>
   <tr>
+    <td align="center" width="180"><img src="BraveTweaker.png" width="140" alt="BraveTweaker" /><br /><code>BraveTweaker.png</code></td>
     <td align="center" width="180"><img src="Captura.png" width="140" alt="Captura" /><br /><code>Captura.png</code></td>
     <td align="center" width="180"><img src="Carmen.jpg" width="140" alt="Carmen" /><br /><code>Carmen.jpg</code></td>
     <td align="center" width="180"><img src="Emissa.jpg" width="140" alt="Emissa" /><br /><code>Emissa.jpg</code></td>
-    <td align="center" width="180"><img src="FFMPEG-Toolkit.jpg" width="140" alt="FFMPEG-Toolkit" /><br /><code>FFMPEG-Toolkit.jpg</code></td>
   </tr>
   <tr>
+    <td align="center" width="180"><img src="FFMPEG-Toolkit.jpg" width="140" alt="FFMPEG-Toolkit" /><br /><code>FFMPEG-Toolkit.jpg</code></td>
     <td align="center" width="180"><img src="Galaxy.jpg" width="140" alt="Galaxy" /><br /><code>Galaxy.jpg</code></td>
     <td align="center" width="180"><img src="Gloria.png" width="140" alt="Gloria" /><br /><code>Gloria.png</code></td>
     <td align="center" width="180"><img src="GloriaRed.png" width="140" alt="GloriaRed" /><br /><code>GloriaRed.png</code></td>
-    <td align="center" width="180"><img src="GloriaSetup.png" width="140" alt="GloriaSetup" /><br /><code>GloriaSetup.png</code></td>
   </tr>
   <tr>
+    <td align="center" width="180"><img src="GloriaSetup.png" width="140" alt="GloriaSetup" /><br /><code>GloriaSetup.png</code></td>
     <td align="center" width="180"><img src="Inscriptio.jpg" width="140" alt="Inscriptio" /><br /><code>Inscriptio.jpg</code></td>
     <td align="center" width="180"><img src="Keystroker.jpg" width="140" alt="Keystroker" /><br /><code>Keystroker.jpg</code></td>
     <td align="center" width="180"><img src="Kintsugi.jpg" width="140" alt="Kintsugi" /><br /><code>Kintsugi.jpg</code></td>
-    <td align="center" width="180"><img src="LLMSkillz.png" width="140" alt="LLMSkillz" /><br /><code>LLMSkillz.png</code></td>
   </tr>
   <tr>
+    <td align="center" width="180"><img src="LLMSkillz.png" width="140" alt="LLMSkillz" /><br /><code>LLMSkillz.png</code></td>
     <td align="center" width="180"><img src="Lumina.jpeg" width="140" alt="Lumina" /><br /><code>Lumina.jpeg</code></td>
     <td align="center" width="180"><img src="Lyra.png" width="140" alt="Lyra" /><br /><code>Lyra.png</code></td>
     <td align="center" width="180"><img src="Monjita.png" width="140" alt="Monjita" /><br /><code>Monjita.png</code></td>
-    <td align="center" width="180"><img src="Mutatio.jpg" width="140" alt="Mutatio" /><br /><code>Mutatio.jpg</code></td>
   </tr>
   <tr>
+    <td align="center" width="180"><img src="Mutatio.jpg" width="140" alt="Mutatio" /><br /><code>Mutatio.jpg</code></td>
     <td align="center" width="180"><img src="Navalia.png" width="140" alt="Navalia" /><br /><code>Navalia.png</code></td>
+    <td align="center" width="180"><img src="Notula.png" width="140" alt="Notula" /><br /><code>Notula.png</code></td>
     <td align="center" width="180"><img src="Orca.png" width="140" alt="Orca" /><br /><code>Orca.png</code></td>
+  </tr>
+  <tr>
     <td align="center" width="180"><img src="Quick%20Notes.jpeg" width="140" alt="Quick Notes" /><br /><code>Quick Notes.jpeg</code></td>
     <td align="center" width="180"><img src="Sectator.png" width="140" alt="Sectator" /><br /><code>Sectator.png</code></td>
-  </tr>
-  <tr>
     <td align="center" width="180"><img src="Simulacrum.jpg" width="140" alt="Simulacrum" /><br /><code>Simulacrum.jpg</code></td>
     <td align="center" width="180"><img src="Tabula%20Rasa.png" width="140" alt="Tabula Rasa" /><br /><code>Tabula Rasa.png</code></td>
-    <td align="center" width="180"><img src="Tabula.jpg" width="140" alt="Tabula" /><br /><code>Tabula.jpg</code></td>
-    <td align="center" width="180"><img src="Vulpes.png" width="140" alt="Vulpes" /><br /><code>Vulpes.png</code></td>
   </tr>
   <tr>
+    <td align="center" width="180"><img src="Tabula.jpg" width="140" alt="Tabula" /><br /><code>Tabula.jpg</code></td>
+    <td align="center" width="180"><img src="Vulpes.png" width="140" alt="Vulpes" /><br /><code>Vulpes.png</code></td>
     <td align="center" width="180"><img src="Wallupus.png" width="140" alt="Wallupus" /><br /><code>Wallupus.png</code></td>
     <td align="center" width="180"><img src="Windows%20Tweaks.png" width="140" alt="Windows Tweaks" /><br /><code>Windows Tweaks.png</code></td>
+  </tr>
+  <tr>
     <td align="center" width="180"><img src="WingetUI.png" width="140" alt="WingetUI" /><br /><code>WingetUI.png</code></td>
+    <td align="center" width="180"></td>
+    <td align="center" width="180"></td>
     <td align="center" width="180"></td>
   </tr>
 </table>
@@ -139,6 +145,7 @@ git clone https://github.com/projectGloria/Signa.git
 | File | Format | Resolution | Size | Background Hex |
 | :--- | :--- | :--- | :--- | :--- |
 | [`Ada.png`](Ada.png) | PNG | `1254x1254` | 2.84 MB | `#910204` |
+| [`Aspectus.png`](Aspectus.png) | PNG | `1254x1254` | 2.75 MB | `#A9030E` |
 | [`Auriga.png`](Auriga.png) | PNG | `1254x1254` | 2.78 MB | `#0134F1` |
 | [`Babbage.png`](Babbage.png) | PNG | `1254x1254` | 2.80 MB | `#A30201` |
 | [`BraveTweaker.png`](BraveTweaker.png) | PNG | `1254x1254` | 2.84 MB | `#F72002` |
@@ -159,6 +166,7 @@ git clone https://github.com/projectGloria/Signa.git
 | [`Monjita.png`](Monjita.png) | PNG | `4096x6467` | 2.10 MB | `#000000` |
 | [`Mutatio.jpg`](Mutatio.jpg) | JPG | `2048x2048` | 2.19 MB | `#137952` |
 | [`Navalia.png`](Navalia.png) | PNG | `1254x1254` | 2.68 MB | `#91010F` |
+| [`Notula.png`](Notula.png) | PNG | `1254x1254` | 1.96 MB | `#000000` |
 | [`Orca.png`](Orca.png) | PNG | `1254x1254` | 2.68 MB | `#035DBE` |
 | [`Quick Notes.jpeg`](Quick%20Notes.jpeg) | JPEG | `2048x2048` | 1.73 MB | `#F37A11` |
 | [`Sectator.png`](Sectator.png) | PNG | `1254x1254` | 3.09 MB | `#06B004` |
